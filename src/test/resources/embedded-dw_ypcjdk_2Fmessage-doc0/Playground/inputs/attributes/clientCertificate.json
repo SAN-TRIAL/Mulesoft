@@ -1,0 +1,76 @@
+{
+  "basicConstraints": 34,
+  "criticalExtensionOIDs": [
+    "dictum",
+    "erat",
+    "ipsum"
+  ],
+  "extendedKeyUsage": [
+    "semper",
+    "molestie",
+    "justo"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "vitae"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alden",
+      "type": 84
+    }
+  ],
+  "issuerDN": {
+    "commonName": "ipsum",
+    "name": "Danilo"
+  },
+  "issuerUniqueID": [
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Cristopher"
+  },
+  "keyUsage": [
+    false,
+    true,
+    true
+  ],
+  "name": "Burton",
+  "nonCriticalExtensionOIDs": [
+    "Aliquam",
+    "mi",
+    "ut"
+  ],
+  "notAfter": "2022-07-30",
+  "notBefore": "2024-12-21",
+  "publicKey": {
+    "algorithm": "faucibus",
+    "modulus": 15,
+    "params": 50,
+    "publicKey": "elit"
+  },
+  "serialNumber": 31,
+  "serialNumberObject": {
+    "serialNumber": 71
+  },
+  "sigAlgName": "felis",
+  "sigAlgOID": "molestie",
+  "subjectAlternativeNames": [
+    {
+      "name": "Adan",
+      "type": 62
+    }
+  ],
+  "subjectDN": {
+    "commonName": "erat",
+    "name": "Cedrick"
+  },
+  "subjectX500Principal": {
+    "name": "Abigail"
+  },
+  "type": "a",
+  "version": 0
+}

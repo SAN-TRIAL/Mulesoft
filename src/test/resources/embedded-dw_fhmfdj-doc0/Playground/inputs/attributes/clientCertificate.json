@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 59,
+  "criticalExtensionOIDs": [
+    "Aliquam",
+    "eros"
+  ],
+  "extendedKeyUsage": [
+    "eros",
+    "consectetur"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "arcu"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Almeda",
+      "type": 64
+    }
+  ],
+  "issuerDN": {
+    "commonName": "consectetur",
+    "name": "Amberly"
+  },
+  "issuerUniqueID": [
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Amina"
+  },
+  "keyUsage": [
+    false,
+    true,
+    true
+  ],
+  "name": "Adolph",
+  "nonCriticalExtensionOIDs": [
+    "pulvinar",
+    "ipsum",
+    "nibh"
+  ],
+  "notAfter": "2022-10-18",
+  "notBefore": "2026-05-24",
+  "publicKey": {
+    "algorithm": "nibh",
+    "modulus": 16,
+    "params": 53,
+    "publicKey": "arcu"
+  },
+  "serialNumber": 31,
+  "serialNumberObject": {
+    "serialNumber": 56
+  },
+  "sigAlgName": "mi",
+  "sigAlgOID": "consectetur",
+  "subjectAlternativeNames": [
+    {
+      "name": "Albina",
+      "type": 80
+    }
+  ],
+  "subjectDN": {
+    "commonName": "convallis",
+    "name": "Alvina"
+  },
+  "subjectX500Principal": {
+    "name": "Cedric"
+  },
+  "type": "Lorem",
+  "version": 5
+}

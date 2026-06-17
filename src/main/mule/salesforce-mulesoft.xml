@@ -1,0 +1,32 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns:os="http://www.mulesoft.org/schema/mule/os" xmlns:salesforce="http://www.mulesoft.org/schema/mule/salesforce" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd  http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd  http://www.mulesoft.org/schema/mule/salesforce http://www.mulesoft.org/schema/mule/salesforce/current/mule-salesforce.xsd  http://www.mulesoft.org/schema/mule/os http://www.mulesoft.org/schema/mule/os/current/mule-os.xsd
+	http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
+  <configuration-properties file="local.properties" doc:name="Configuration properties" doc:id="config-props"/>
+  <http:listener-config name="Listener-config">
+    <http:listener-connection host="0.0.0.0" port="8081"></http:listener-connection>
+  </http:listener-config>
+  <os:object-store name="ObjectStore_Config" persistent="false"></os:object-store>
+  <salesforce:sfdc-config name="Salesforce_connection">
+    <salesforce:oauth-client-credentials-connection>
+      <salesforce:oauth-client-credentials clientId="${salesforce.clientId}" clientSecret="${salesforce.clientSecret}" tokenUrl="${salesforce.tokenUrl}"></salesforce:oauth-client-credentials>
+    </salesforce:oauth-client-credentials-connection>
+  </salesforce:sfdc-config>
+  <flow name="getAccountsFlow">
+    <http:listener config-ref="Listener-config" doc:id="cggddc" doc:name="Listener" path="/accounts"></http:listener>
+    <salesforce:query config-ref="Salesforce_connection" doc:id="evtecy" doc:name="Query">
+      <salesforce:salesforce-query><![CDATA[SELECT Id, Name
+FROM Account
+LIMIT 10
+]]></salesforce:salesforce-query>
+    </salesforce:query>
+        <logger doc:name="Logger" doc:id="ypcjdk" message='#[write(payload, "application/json")]'/>
+        <ee:transform doc:name="Transform" doc:id="hyvkyt" >
+            <ee:message >
+                <ee:set-payload doc:name="Set payload" doc:id="fhmfdj" ><![CDATA[%dw 2.0
+output application/json
+---
+payload]]></ee:set-payload>
+            </ee:message>
+        </ee:transform>
+  </flow>
+</mule>
